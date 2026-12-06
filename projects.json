@@ -1,0 +1,26 @@
+{
+  "projects": [
+    {
+      "id": "boxbrowse",
+      "name": "boxbrowse",
+      "status": "live",
+      "version": "v0.2.0",
+      "tagline": "A text-mode browser for AI agents.",
+      "description": "Turns any page in a real Chrome into a short numbered list, so a bot answers with click 12 instead of guessing from screenshots. Learns repeated jobs and refuses to pay or send without a yes.",
+      "tags": ["python", "cli", "playwright", "ai-agents"],
+      "links": [
+        {"label": "Website", "url": "https://osimodev.github.io/boxbrowse/", "primary": true},
+        {"label": "GitHub", "url": "https://github.com/osimodev/boxbrowse"}
+      ]
+    },
+    {
+      "id": "nix-brain",
+      "name": "nix.brain",
+      "status": "soon",
+      "tagline": "Coming soon - early preview.",
+      "description": "The memory system behind a personal AI assistant, planned as an early open release. Not published yet. We will post updates here as it grows.",
+      "tags": ["ai-agents", "memory"],
+      "links": []
+    }
+  ]
+}
