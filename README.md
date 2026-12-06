@@ -12,7 +12,7 @@ Every card on the site is data-driven. Edit [`projects.json`](projects.json) and
 {
   "id": "my-repo",
   "name": "my-repo",
-  "status": "live",            // "live" or "soon"
+  "status": "live",            // "live", "preview" (live, early preview) or "soon"
   "version": "v0.1.0",         // optional
   "tagline": "One line.",
   "description": "Two honest sentences.",
@@ -24,7 +24,7 @@ Every card on the site is data-driven. Edit [`projects.json`](projects.json) and
 }
 ```
 
-A `"soon"` project shows a "Coming soon · early preview" badge. Push to `main` and GitHub Pages redeploys.
+A `"preview"` project shows a "Live · early preview" badge; a `"soon"` project shows "Coming soon · early preview". Push to `main` and GitHub Pages redeploys.
 
 Preview locally: `python3 -m http.server -d . 8000`
 

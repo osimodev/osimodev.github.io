@@ -7,20 +7,48 @@
       "version": "v0.2.0",
       "tagline": "A text-mode browser for AI agents.",
       "description": "Turns any page in a real Chrome into a short numbered list, so a bot answers with click 12 instead of guessing from screenshots. Learns repeated jobs and refuses to pay or send without a yes.",
-      "tags": ["python", "cli", "playwright", "ai-agents"],
+      "tags": [
+        "python",
+        "cli",
+        "playwright",
+        "ai-agents"
+      ],
       "links": [
-        {"label": "Website", "url": "https://osimodev.github.io/boxbrowse/", "primary": true},
-        {"label": "GitHub", "url": "https://github.com/osimodev/boxbrowse"}
+        {
+          "label": "Website",
+          "url": "https://osimodev.github.io/boxbrowse/",
+          "primary": true
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/osimodev/boxbrowse"
+        }
       ]
     },
     {
       "id": "nix-brain",
       "name": "nix.brain",
-      "status": "soon",
-      "tagline": "Coming soon - early preview.",
-      "description": "The memory system behind a personal AI assistant, planned as an early open release. Not published yet. We will post updates here as it grows.",
-      "tags": ["ai-agents", "memory"],
-      "links": []
+      "status": "preview",
+      "version": "v0.1.0",
+      "tagline": "Graph memory for a local AI persona.",
+      "description": "N.I.X. (Neural Index eXperience): the memory engine behind a private assistant. Stores memories in SQLite, wires them into a neuron graph and recalls the few that matter, with no cloud and no tokens. Early preview with a reproducible LoCoMo retrieval benchmark.",
+      "tags": [
+        "python",
+        "ai-agents",
+        "memory",
+        "sqlite"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/osimodev/nix-brain",
+          "primary": true
+        },
+        {
+          "label": "Benchmark notes",
+          "url": "https://github.com/osimodev/nix-brain/blob/main/benchmarks/locomo/RESULTS.md"
+        }
+      ]
     }
   ]
 }

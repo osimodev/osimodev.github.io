@@ -15,7 +15,7 @@ function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=c
 function card(p){
   var a=el('article','f project'+(p.status==='soon'?' soon':''));
   var top=el('div','p-top');
-  top.appendChild(el('span','badge '+(p.status==='live'?'ok':''),p.status==='live'?'Live':'Coming soon · early preview'));
+  top.appendChild(el('span','badge '+(p.status==='live'||p.status==='preview'?'ok':''),p.status==='live'?'Live':p.status==='preview'?'Live · early preview':'Coming soon · early preview'));
   if(p.version)top.appendChild(el('span','ver',p.version));
   a.appendChild(top);
   a.appendChild(el('h3','',p.name));
