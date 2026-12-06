@@ -40,9 +40,13 @@
       ],
       "links": [
         {
-          "label": "GitHub",
-          "url": "https://github.com/osimodev/nix-brain",
+          "label": "Website",
+          "url": "https://osimodev.github.io/nix-brain/",
           "primary": true
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/osimodev/nix-brain"
         },
         {
           "label": "Benchmark notes",
