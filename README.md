@@ -2,7 +2,7 @@
 
 The account hub for [osimodev](https://github.com/osimodev): <https://osimodev.github.io/>
 
-Open-source tools built with Grok. Free, MIT licensed, no telemetry. Independent projects, not official xAI or Grok products.
+Open-source AI agent tools built with Grok, including [boxbrowse](https://osimodev.github.io/boxbrowse/) (a text-mode browser for AI agents) and [nix.brain](https://osimodev.github.io/nix-brain/) (graph memory for local LLMs). Free, MIT licensed, no telemetry. Independent projects, not official xAI or Grok products.
 
 ## Add a project
 
